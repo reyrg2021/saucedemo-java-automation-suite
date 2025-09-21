@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Known Issues - Expected Failures",
+    "description": "Fallas esperadas debido a bugs conocidos en SauceDemo",
+    "messageRegex": ".*(problem_user|performance_glitch_user|visual_user|error_user).*",
+    "traceRegex": ".*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Performance Issues",
+    "description": "Problemas relacionados con tiempo de respuesta lento",
+    "messageRegex": ".*(timeout|performance|slow|glitch).*",
+    "traceRegex": ".*TimeoutException.*|.*performance.*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Element Not Found",
+    "description": "Elementos no encontrados en la página",
+    "messageRegex": ".*(NoSuchElementException|ElementNotFound|element not found).*",
+    "traceRegex": ".*NoSuchElementException.*|.*ElementNotVisibleException.*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Browser/WebDriver Issues",
+    "description": "Problemas relacionados con WebDriver o el navegador",
+    "messageRegex": ".*(WebDriverException|SessionNotCreatedException|browser).*",
+    "traceRegex": ".*WebDriverException.*|.*SessionNotCreatedException.*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Assertion Failures",
+    "description": "Fallas en las verificaciones de test",
+    "messageRegex": ".*(AssertionError|assertion|expected|actual).*",
+    "traceRegex": ".*AssertionError.*|.*AssertionFailedError.*",
+    "matchedStatuses": ["failed"]
+  },
+  {
+    "name": "User-Specific Bugs",
+    "description": "Bugs específicos de cada tipo de usuario en SauceDemo",
+    "messageRegex": ".*(bug|problem|error|visual|locked).*",
+    "traceRegex": ".*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Authentication Issues",
+    "description": "Problemas relacionados con login/logout",
+    "messageRegex": ".*(login|logout|authentication|locked_out_user).*",
+    "traceRegex": ".*login.*|.*authentication.*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Shopping Cart Issues",
+    "description": "Problemas con funcionalidad del carrito de compras",
+    "messageRegex": ".*(cart|checkout|add.*cart|remove.*cart).*",
+    "traceRegex": ".*cart.*|.*checkout.*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Sorting Issues",
+    "description": "Problemas con ordenamiento de productos",
+    "messageRegex": ".*(sort|sorting|order).*",
+    "traceRegex": ".*sort.*|.*order.*",
+    "matchedStatuses": ["failed", "broken"]
+  },
+  {
+    "name": "Visual Issues",
+    "description": "Problemas visuales que no afectan funcionalidad",
+    "messageRegex": ".*(visual|image|ui|appearance).*",
+    "traceRegex": ".*visual.*|.*image.*",
+    "matchedStatuses": ["failed", "broken"]
+  }
+]
